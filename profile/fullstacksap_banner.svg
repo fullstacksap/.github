@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+  <title id="title">Full Stack SAP</title>
+  <desc id="desc">The Full Stack SAP learning route: SAP Basics, ABAP, RAP and CDS, CAP, Fiori and UI5, Integration Suite, and SAP Business AI. SAP Basics is live; the rest are being written.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.09"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.18" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#0070f2" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0070f2" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1440" height="480" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <!-- background -->
+    <rect width="1440" height="480" fill="#0a0a0b"/>
+    <rect width="1440" height="480" fill="url(#dots)"/>
+    <rect width="1440" height="480" fill="url(#glow)"/>
+    <rect x="0.5" y="0.5" width="1439" height="479" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+
+    <!-- heading -->
+    <text x="120" y="118" fill="#4c9aff" font-size="18" letter-spacing="3">OPEN-SOURCE SAP CURRICULUM</text>
+    <text x="116" y="200" fill="#ededee" font-size="80" font-weight="700" letter-spacing="-2">Full Stack SAP</text>
+    <text x="120" y="248" fill="#9b9ba3" font-size="22">From zero to SAP developer, one lesson at a time.</text>
+    <text x="120" y="280" fill="#9b9ba3" font-size="22">Free systems only.</text>
+
+    <text x="1320" y="118" fill="#71717a" font-size="18" text-anchor="end">fullstacksap.com</text>
+
+    <!-- route -->
+    <line x1="180" y1="380" x2="360" y2="380" stroke="#34d399" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+    <line x1="360" y1="380" x2="1260" y2="380" stroke="#3f3f46" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+
+    <!-- start marker -->
+    <g transform="translate(180 318)">
+      <rect x="-62" y="-20" width="124" height="30" rx="15" fill="#047857" fill-opacity="0.18" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="0" y="1" fill="#34d399" font-size="14" text-anchor="middle" letter-spacing="1.5">START HERE</text>
+    </g>
+
+    <!-- stations -->
+    <g font-size="18" text-anchor="middle">
+      <g transform="translate(180 380)">
+        <circle r="17" fill="#34d399" fill-opacity="0.2"/>
+        <circle r="10" fill="#34d399"/>
+        <text y="46" fill="#ededee">00 SAP Basics</text>
+        <text y="70" fill="#34d399" font-size="14">live</text>
+      </g>
+      <g transform="translate(360 380)">
+        <circle r="10" fill="#0a0a0b" stroke="#52525b" stroke-width="3"/>
+        <text y="46" fill="#9b9ba3">01 ABAP</text>
+      </g>
+      <g transform="translate(540 380)">
+        <circle r="10" fill="#0a0a0b" stroke="#52525b" stroke-width="3"/>
+        <text y="46" fill="#9b9ba3">02 RAP + CDS</text>
+      </g>
+      <g transform="translate(720 380)">
+        <circle r="10" fill="#0a0a0b" stroke="#52525b" stroke-width="3"/>
+        <text y="46" fill="#9b9ba3">03 CAP</text>
+      </g>
+      <g transform="translate(900 380)">
+        <circle r="10" fill="#0a0a0b" stroke="#52525b" stroke-width="3"/>
+        <text y="46" fill="#9b9ba3">04 Fiori + UI5</text>
+      </g>
+      <g transform="translate(1080 380)">
+        <circle r="10" fill="#0a0a0b" stroke="#52525b" stroke-width="3"/>
+        <text y="46" fill="#9b9ba3">05 Integration</text>
+      </g>
+      <g transform="translate(1260 380)">
+        <circle r="10" fill="#0a0a0b" stroke="#52525b" stroke-width="3"/>
+        <text y="46" fill="#9b9ba3">06 Business AI</text>
+      </g>
+    </g>
+  </g>
+</svg>
