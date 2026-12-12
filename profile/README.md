@@ -1,6 +1,10 @@
 ## Welcome To Full Stack SAP!
 
-![Full Stack SAP learning route](https://raw.githubusercontent.com/fullstacksap/.github/main/profile/fullstacksap_banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fullstacksap/.github/main/profile/hero-dark-clean.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fullstacksap/.github/main/profile/hero-light-clean.png">
+  <img alt="Full Stack SAP learning route" src="https://raw.githubusercontent.com/fullstacksap/.github/main/profile/hero-light-clean.png" width="100%">
+</picture>
 
 [Full Stack SAP](https://fullstacksap.com) is a free, open-source curriculum for learning SAP development from zero. We take you from what SAP is through ABAP, CAP, Fiori, integration and BTP, one lesson at a time, using only free systems and trials.
 
